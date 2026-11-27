@@ -1,0 +1,21 @@
+CARD STUDIO MelodiA - Proyecto para generar Setup.exe
+
+Este ZIP NO contiene un Setup.exe compilado. Incluye la aplicación y una automatización
+para compilar en un equipo Windows de GitHub Actions, con Python y Chromium incluidos.
+
+PASOS:
+1. Crea un repositorio PRIVADO en GitHub.
+2. Sube el CONTENIDO de esta carpeta a la raiz del repositorio (incluida .github).
+3. Abre Actions > Crear instalador Windows > Run workflow.
+4. Cuando termine, descarga el artifact CARD_STUDIO_MelodiA_Setup.
+5. Extrae el artifact y ejecuta CARD_STUDIO_MelodiA_Setup.exe en Windows.
+
+El programa se instala en AppData Local, crea accesos directos y conserva la
+interfaz de las 8 energias y la URL /dinamica-overlay.html.
+
+ADVERTENCIAS:
+- No se ha compilado ni probado en Windows en este entorno.
+- La compilacion puede necesitar ajustes por cambios en Playwright/Chromium.
+- No esta firmado digitalmente; Windows SmartScreen puede mostrar advertencias.
+- El servidor local escucha en puerto 8765; usalo solo en red privada.
+- El instalador puede pesar cientos de MB por Chromium.
