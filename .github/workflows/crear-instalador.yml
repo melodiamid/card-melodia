@@ -22,13 +22,13 @@ jobs:
       - name: Crear ejecutable con Python integrado
         shell: pwsh
         run: |
-          python -m PyInstaller --noconfirm --clean --onedir --console --name CARD_STUDIO --collect-all playwright Aplicacion/launcher.py
-          Copy-Item Aplicacion/server.py dist/CARD_STUDIO/server.py
-          Copy-Item Aplicacion/*.html dist/CARD_STUDIO/
-          Copy-Item Aplicacion/*.svg dist/CARD_STUDIO/ -ErrorAction SilentlyContinue
-          Copy-Item Aplicacion/*.png dist/CARD_STUDIO/ -ErrorAction SilentlyContinue
-          Copy-Item Aplicacion/*.jpg dist/CARD_STUDIO/ -ErrorAction SilentlyContinue
-          Copy-Item Aplicacion/*.webp dist/CARD_STUDIO/ -ErrorAction SilentlyContinue
+          python -m PyInstaller --noconfirm --clean --onedir --console --name CARD_STUDIO --collect-all playwright launcher.py
+          Copy-Item server.py dist/CARD_STUDIO/server.py
+          Copy-Item *.html dist/CARD_STUDIO/
+          Copy-Item *.svg dist/CARD_STUDIO/ -ErrorAction SilentlyContinue
+          Copy-Item *.png dist/CARD_STUDIO/ -ErrorAction SilentlyContinue
+          Copy-Item *.jpg dist/CARD_STUDIO/ -ErrorAction SilentlyContinue
+          Copy-Item *.webp dist/CARD_STUDIO/ -ErrorAction SilentlyContinue
       - name: Integrar Chromium en el paquete
         shell: pwsh
         run: |
