@@ -1,0 +1,1 @@
+V13: TOP 3/5/10 y SET COMPLETO ordenados por precio USD de mayor a menor. Overlay multiple ordena tambien las cartas añadidas manualmente. Carrusel mantiene el orden por precio y separacion temporal uniforme. Cartas sin precio no se incluyen en TOP.

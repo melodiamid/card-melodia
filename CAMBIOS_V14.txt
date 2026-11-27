@@ -1,0 +1,1 @@
+V14: carrusel de cinta continua, sin espacios vacíos; orden descendente por USD; separación ajustable; segundo efecto 3D simultáneo (flotar, giro 360, balanceo); tipo de cambio manual USD/MXN persistente durante ejecución.

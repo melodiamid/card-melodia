@@ -1,0 +1,12 @@
+CONTROL DESDE EL CELULAR - CARD STUDIO MelodiA V24
+
+1. Conecta tu PC Windows y tu celular a la MISMA red Wi-Fi privada.
+2. Ejecuta INICIAR.bat en la PC y deja abierta la consola.
+3. En la consola busca CONTROL DESDE CELULAR: http://192.168.x.x:8765/
+4. Abre esa direccion en Chrome/Safari del celular (NO uses 127.0.0.1).
+5. Si no conecta, configura el firewall de Windows para permitir Python SOLO en redes PRIVADAS. No habilites redes publicas.
+6. Si el Wi-Fi tiene aislamiento de clientes, desactivalo en una red privada de confianza o usa una red que permita comunicacion entre dispositivos.
+7. La PC debe permanecer encendida; Chromium, Collectr y las fuentes OBS se ejecutan en ella.
+8. Las fuentes OBS en la PC pueden seguir usando http://127.0.0.1:8765/overlay.html?slot=multiple (o a/b).
+
+SEGURIDAD: El panel no tiene autenticacion. Cualquier dispositivo conectado a esa red privada podria acceder al control. NO publiques el puerto 8765 en Internet, no uses port forwarding ni redes publicas.

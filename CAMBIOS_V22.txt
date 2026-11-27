@@ -1,0 +1,1 @@
+V22: Tipo de cambio automático desde ADVFN México, campo Cierre (no Último, Apertura, Compra ni Venta). Caché independiente fx_advfn_cierre.json. Actualización cada 30 minutos y manual.

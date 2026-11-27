@@ -1,0 +1,1 @@
+V24: servidor accesible en la red local, enlace IP en consola, navegación y controles adaptados a celular. Mantiene el resto de V23. Sin acceso desde fuera de casa ni autenticación.

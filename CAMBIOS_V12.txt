@@ -1,0 +1,1 @@
+V12: Ajuste del carrusel de derecha a izquierda. Las tarjetas se desplazan con separación más compacta y constante, sin intervalos vacíos largos. Se conserva la V11 para el resto de funciones.

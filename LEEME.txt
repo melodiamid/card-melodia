@@ -1,21 +1,23 @@
-CARD STUDIO MelodiA - Proyecto para generar Setup.exe
+CARD STUDIO MelodiA — Extractor V5
 
-Este ZIP NO contiene un Setup.exe compilado. Incluye la aplicación y una automatización
-para compilar en un equipo Windows de GitHub Actions, con Python y Chromium incluidos.
+1. Cierra cualquier versión anterior de CARD STUDIO.
+2. Descomprime todo en una carpeta nueva.
+3. Ejecuta INICIAR.bat y espera a que se abra la interfaz.
+4. Selecciona English y pulsa Actualizar expansiones.
+5. Chromium se abrirá visible y pequeño. No lo cierres mientras consulta.
 
-PASOS:
-1. Crea un repositorio PRIVADO en GitHub.
-2. Sube el CONTENIDO de esta carpeta a la raiz del repositorio (incluida .github).
-3. Abre Actions > Crear instalador Windows > Run workflow.
-4. Cuando termine, descarga el artifact CARD_STUDIO_MelodiA_Setup.
-5. Extrae el artifact y ejecuta CARD_STUDIO_MelodiA_Setup.exe en Windows.
+CORRECCIÓN V5:
+Collectr renderiza las expansiones en tarjetas <li> con navegación por JavaScript.
+El extractor anterior exigía enlaces <a href=...groupId=...> y devolvía cero.
+Ahora obtiene el identificador de cada expansión desde la imagen oficial
+/catalog-groups/group_XXXXX.png, además de nombre, fecha y cantidad de cartas.
 
-El programa se instala en AppData Local, crea accesos directos y conserva la
-interfaz de las 8 energias y la URL /dinamica-overlay.html.
+LIMITACIÓN: No se ha comprobado todavía la extracción completa de cartas y precios
+ni el selector de idiomas en un equipo Windows con acceso a Collectr.
+Diagnóstico: http://127.0.0.1:8765/api/diagnostic
 
-ADVERTENCIAS:
-- No se ha compilado ni probado en Windows en este entorno.
-- La compilacion puede necesitar ajustes por cambios en Playwright/Chromium.
-- No esta firmado digitalmente; Windows SmartScreen puede mostrar advertencias.
-- El servidor local escucha en puerto 8765; usalo solo en red privada.
-- El instalador puede pesar cientos de MB por Chromium.
+V7: Carrusel secuencial sin cartas encimadas; holográfico ajustado al marco; precio debajo de la carta; USD y MXN con tipo de cambio consultado en línea. Si la tasa no está disponible, se indica en pantalla y no se inventa.
+
+V9: Ajuste de proporcion 63:88 en overlays, holografico recortado, USD antes de MXN, cache persistente y parada temprana de escaneo si no aparecen novedades. Actualizar expansiones fuerza consulta; al abrir usa cache.
+
+V10: Reversos personalizados mediante imagen local en panel derecho; animación USD a MXN cada 8 segundos. Los valores MXN se convierten con tipo de cambio externo, NO son precios MXN nativos de Collectr.

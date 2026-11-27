@@ -1,0 +1,1 @@
+Dinámica de 8 energías Pokémon. Panel: http://127.0.0.1:8765/dinamica . Overlay: http://127.0.0.1:8765/dinamica-overlay . Se incluyen las ocho imágenes aportadas por el usuario. Controles: nombres, título, precio, tamaños, colores, animación y velocidad. Desde celular usa la IP local del PC.

@@ -1,0 +1,1 @@
+V19: Carrusel por vueltas completas. Las cartas avanzan una sola vez en orden; la primera vuelve a aparecer únicamente cuando la última ha salido totalmente por la izquierda. Sin duplicados ni reciclaje de nodos durante la vuelta.

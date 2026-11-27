@@ -1,0 +1,149 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:transparent;overflow:hidden;font-family:Inter,Arial,sans-serif}.stage{width:100%;height:100%;display:flex;align-items:center;justify-content:center;gap:1.5%;perspective:1400px;overflow:hidden}.item{--footer-height:78px;position:relative;width:24%;height:94%;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;animation-duration:var(--dur,12s);animation-iteration-count:infinite;animation-timing-function:ease-in-out;transform-style:preserve-3d}.single .item{width:74%;height:96%}.card3d{width:auto;height:auto;flex:0 1 auto;aspect-ratio:63/88;max-height:calc(100% - var(--footer-height,78px));max-width:100%;position:relative;transform-style:preserve-3d;transition:transform .2s}.face{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;backface-visibility:hidden;border-radius:4%/3%;overflow:hidden}.face.front img{display:block;width:100%;height:100%;object-fit:contain}.face.back{transform:rotateY(180deg);border:9px solid #f4f1df;background:radial-gradient(ellipse at center,#e2f3ff 0%,#195ab4 34%,#122c86 70%,#061b57 100%);box-shadow:inset 0 0 0 4px #16377d}.back .ball{width:70%;aspect-ratio:1;border-radius:50%;border:11px solid #f3f5ef;background:linear-gradient(#df2535 0 46%,#20252d 46% 55%,#f9faf9 55%);position:relative;box-shadow:0 0 0 6px #122a61}.back .ball:after{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:24%;aspect-ratio:1;border:7px solid #292d33;border-radius:50%;background:white}.back.japanese{background:radial-gradient(ellipse,#f9e8bb 0%,#c59e58 48%,#62451e 100%);border-color:#d5bb72;box-shadow:inset 0 0 0 4px #78521e}.back.japanese .ball{border-color:#e7c985;box-shadow:0 0 0 6px #775621}.holo{position:absolute;inset:0;border-radius:inherit;clip-path:inset(0 round 3%);pointer-events:none;mix-blend-mode:screen;opacity:.24;background:linear-gradient(120deg,transparent 12%,#e65acb50 28%,#71e9ff80 43%,#ffe58580 55%,#77f5c850 67%,transparent 84%);background-size:240% 240%;animation:holo 4s linear infinite}.price,.winner{color:white;background:#14212ce8;border-radius:6px;padding:3px 7px;font-weight:800;line-height:1.12;flex-shrink:0;white-space:nowrap;text-align:center;max-width:none;overflow:visible;text-overflow:clip}.winner{background:#15293bdb;margin-top:3px}.price{margin-top:5px;display:flex;flex-direction:column;gap:1px}.price .mxn{font-size:.72em;opacity:.94}.stage.carousel-mode{position:relative;display:block}.carousel-mode .item{position:absolute;left:0;top:3%;height:94%;width:min(26%,260px);animation-name:carouselTravel;animation-timing-function:linear;animation-iteration-count:infinite;animation-fill-mode:both}.carousel-mode.single{display:flex}.carousel-mode.single .item{width:74%}.spin .card3d{animation:flip var(--dur) ease-in-out infinite}.carousel:not(.carousel-mode .item){animation-name:carousel}.fan{animation-name:fan}.spin{animation-name:float}.zoom{animation-name:zoom}.slide{animation-name:slide}.float{animation-name:float}.tilt{animation-name:tilt}.scan{animation-name:scan}.particles{animation-name:particles}.none{animation:none}@keyframes flip{0%,15%{transform:rotateY(0)}42%,60%{transform:rotateY(180deg)}90%,100%{transform:rotateY(360deg)}}@keyframes holo{from{background-position:100% 0}to{background-position:-100% 100%}}@keyframes carousel{0%{transform:translateX(170%);opacity:0}12%{opacity:1}75%{opacity:1}100%{transform:translateX(-170%);opacity:0}}@keyframes fan{0%,100%{transform:translateY(12%) rotateY(-22deg) rotateZ(-7deg) scale(.86);opacity:.6}45%,60%{transform:translateY(-2%) rotateY(0) scale(1.05);opacity:1}85%{transform:translateY(6%) rotateY(19deg) rotateZ(6deg);opacity:.85}}@keyframes zoom{0%,100%{transform:translateZ(-400px) scale(.65);opacity:0}20%,70%{transform:translateZ(0) scale(1);opacity:1}85%{transform:translateZ(220px) scale(1.3);opacity:0}}@keyframes slide{0%{transform:translateX(150%);opacity:0}18%,75%{transform:translateX(0);opacity:1}100%{transform:translateX(-150%);opacity:0}}@keyframes float{0%,100%{transform:translateY(5%) rotateZ(-3deg)}50%{transform:translateY(-6%) rotateZ(3deg)}}@keyframes tilt{0%,100%{transform:rotateY(-28deg) rotateX(14deg) scale(.8);opacity:0}18%{opacity:1}45%,68%{transform:rotateY(12deg) rotateX(-8deg) scale(1.05);opacity:1}88%{transform:rotateY(0) rotateX(0) scale(1.2);opacity:0}}@keyframes scan{0%,100%{transform:translateY(-28%) scale(1.65);opacity:0}15%{opacity:1}40%{transform:translateY(17%) scale(1.55)}75%{transform:translateY(0) scale(.95);opacity:1}95%{opacity:0}}@keyframes particles{0%{transform:scale(.8);opacity:0;filter:blur(10px)}20%,60%{transform:scale(1);opacity:1;filter:blur(0)}80%{transform:scale(1.12) rotateZ(8deg);opacity:.5;filter:blur(12px)}100%{transform:scale(1.4) rotateZ(20deg);opacity:0;filter:blur(25px)}}
+.face.back{border:0;background:transparent;box-shadow:none}.face.back .reverse-art{display:block;width:100%;height:100%;object-fit:contain;border-radius:4%/3%}.face.back .ball{display:none}
+/* V9: carta 63:88, sin deformacion. Precio reservado bajo la carta. */
+.item{justify-content:center;gap:0;min-height:0}
+.card3d{flex:none!important;aspect-ratio:63/88!important;width:auto!important;height:auto!important;max-height:calc(100% - var(--footer-height,82px))!important;max-width:100%!important;min-width:0;min-height:0;overflow:visible}
+.face.front img,.face.back .reverse-art{object-fit:contain!important;max-width:100%;max-height:100%}
+.face.front{isolation:isolate;overflow:hidden}
+.face.front .holo{position:absolute;inset:0;border-radius:inherit;overflow:hidden;clip-path:inset(0 round 3%);pointer-events:none}
+.price{position:relative;margin-top:5px;line-height:1.08;flex:none;max-width:100%;z-index:2}
+/* V11: badge auto-sized, no truncation, prices cross-fade without changing width */
+.price{display:inline-grid!important;grid-template-areas:"amount";align-items:center;justify-items:center;align-self:center;width:max-content!important;max-width:none!important;min-width:max-content!important;overflow:visible!important;padding:6px 12px!important;border-radius:8px;line-height:1.2!important;white-space:nowrap!important;box-sizing:content-box!important}
+.price .usd,.price .mxn{grid-area:amount;position:relative!important;inset:auto!important;font-size:1em!important;display:block;white-space:nowrap!important;opacity:1;animation:none}
+.price.flip-price .usd,.price.flip-price .mxn{position:relative!important;inset:auto!important;transform:none!important;animation-duration:8s;animation-timing-function:ease-in-out;animation-iteration-count:infinite}
+.price.flip-price .usd{animation-name:priceUSD11}
+.price.flip-price .mxn{animation-name:priceMXN11}
+@keyframes priceUSD11{0%,42%{opacity:1;transform:translateY(0)}48%,93%{opacity:0;transform:translateY(-6px)}100%{opacity:1;transform:translateY(0)}}
+@keyframes priceMXN11{0%,42%{opacity:0;transform:translateY(6px)}48%,93%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(6px)}}
+@supports (width: min(1px, 2px)) {
+ .card3d{height:min(calc((100vw - 12px)*88/63),calc(100% - var(--footer-height,82px)))!important;width:auto!important;aspect-ratio:63/88!important}
+ .multiple .card3d{height:min(calc(24vw*88/63),calc(100% - var(--footer-height,82px)))!important}
+ .carousel-mode .card3d{height:min(calc(24vw*88/63),calc(100% - var(--footer-height,82px)))!important}
+ .single .card3d{height:min(calc(70vw*88/63),calc(100% - var(--footer-height,82px)))!important}
+}
+
+/* V18: movimiento real de cartas individuales, sin duplicados simultáneos */
+.stage.carousel-mode{display:block;overflow:hidden;position:relative}
+.carousel-mode .moving-track{position:absolute;left:0;top:0;height:100%;display:flex;align-items:center;gap:var(--carousel-gap,22px);width:max-content;will-change:transform;transform:translate3d(0,0,0)}
+.carousel-mode .moving-track>.item{position:relative!important;left:auto!important;top:auto!important;width:var(--carousel-width,230px)!important;min-width:var(--carousel-width,230px)!important;height:95%!important;animation:none!important;transform:none!important;flex-shrink:0}
+.carousel-mode .card3d{height:min(calc(var(--carousel-width,230px)*88/63),calc(100% - var(--footer-height,82px)))!important;max-width:100%!important}
+@keyframes conveyorV14{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.card3d.extra-float{animation:cardFloatV14 3.5s ease-in-out infinite!important}
+.card3d.extra-spin{animation:cardSpinV14 8s linear infinite!important}
+.card3d.extra-sway{animation:cardSwayV14 4s ease-in-out infinite!important}
+@keyframes cardFloatV14{0%,100%{transform:translateY(5px)}50%{transform:translateY(-9px)}}
+@keyframes cardSpinV14{from{transform:rotateY(0)}to{transform:rotateY(360deg)}}
+@keyframes cardSwayV14{0%,100%{transform:rotateY(-15deg) rotateX(5deg)}50%{transform:rotateY(15deg) rotateX(-5deg)}}
+
+/* V17: fixed-price single-line badges, no overlapping labels. */
+.item .price{position:relative!important;display:grid!important;grid-template-areas:"price";width:max-content!important;min-width:0!important;max-width:calc(100vw - 8px)!important;align-self:center!important;justify-items:center!important;align-items:center!important;padding:5px 12px!important;margin-top:7px!important;white-space:nowrap!important;line-height:1.2!important;box-sizing:border-box!important;isolation:isolate;overflow:visible!important}
+.item .price>span{grid-area:price!important;display:block!important;position:relative!important;inset:auto!important;white-space:nowrap!important;font-size:1em!important;line-height:1.2!important;transform:none;pointer-events:none}
+.item .price.flip-price .usd{animation:priceUsdV17 8s steps(1,end) infinite!important}
+.item .price.flip-price .mxn{animation:priceMxnV17 8s steps(1,end) infinite!important}
+@keyframes priceUsdV17{0%,48%{visibility:visible;opacity:1}50%,99%{visibility:hidden;opacity:0}100%{visibility:visible;opacity:1}}
+@keyframes priceMxnV17{0%,48%{visibility:hidden;opacity:0}50%,99%{visibility:visible;opacity:1}100%{visibility:hidden;opacity:0}}
+/* Separate footer from card while keeping the 63:88 ratio. */
+.item .card3d{flex-shrink:0!important}
+</style><div class="stage" id="stage"></div><script>
+const slot=new URLSearchParams(location.search).get('slot')||'multiple',stage=document.getElementById('stage');
+let signature='',structureSignature='',fxRate=null,lastFx=0;
+let carouselRaf=0,carouselLast=0,carouselOffset=0,carouselSpeed=65;
+// Reproduce una vuelta completa en orden: 1,2,...,N. Solo reinicia
+// cuando la ULTIMA carta ya salió totalmente por la izquierda.
+function stopCarousel(){if(carouselRaf)cancelAnimationFrame(carouselRaf);carouselRaf=0;carouselLast=0;carouselOffset=0;}
+function animateCarousel(t){
+ const track=stage.querySelector('.moving-track');
+ if(!track){stopCarousel();return;}
+ if(!carouselLast)carouselLast=t;
+ const dt=Math.min(.08,Math.max(0,(t-carouselLast)/1000));carouselLast=t;
+ carouselOffset+=dt*carouselSpeed;
+ const viewport=stage.clientWidth;
+ const trackWidth=track.scrollWidth;
+ // Empieza con la primera carta entrando por el extremo derecho.
+ // No se clonan ni se reordenan nodos durante la vuelta.
+ if(carouselOffset>=viewport+trackWidth){carouselOffset=0;}
+ track.style.transform=`translate3d(${viewport-carouselOffset}px,0,0)`;
+ carouselRaf=requestAnimationFrame(animateCarousel);
+}
+
+const safe=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const clamp=(n,a,b,d)=>Math.max(a,Math.min(b,Number(n)||d));
+async function getFx(){if(Date.now()-lastFx<300000)return;lastFx=Date.now();try{const r=await fetch('/api/fx',{cache:'no-store'});const d=await r.json();fxRate=d.rate||null}catch(e){}}
+function priceHTML(value,cfg){if(!cfg.showPrice||value==null||!Number.isFinite(Number(value)))return '';
+ const v=Number(value),mode=cfg.currency||'both',usd=`<span class="usd">$${v.toFixed(2)} USD</span>`,mxn=fxRate?`<span class="mxn">$${(v*fxRate).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})} MXN</span>`:'';
+ return `<div class="price ${mode==='both'&&fxRate?'flip-price':''}" style="font-size:${clamp(cfg.priceFont,10,100,28)}px">${mode==='mxn'?(mxn||usd):mode==='usd'?usd:usd+mxn}</div>`;
+}
+async function update(){try{
+ await getFx();const r=await fetch('/api/state',{cache:'no-store'}),s=await r.json();
+ if(s.fxOverride!=null && Number(s.fxOverride)>0)fxRate=Number(s.fxOverride);
+ const items=slot==='multiple'?(s.multiple||[]):(s[slot]?[s[slot]]:[]),cfg=s[slot+'Settings']||{animation:'none',duration:12,showPrice:true};
+ const ordered=slot==='multiple'?items.slice().sort((a,b)=>(Number(b.price)||0)-(Number(a.price)||0)||String(a.name||'').localeCompare(String(b.name||''))):items;
+ const list=ordered.slice(0,slot==='multiple'?50:1),isCarousel=['carousel','carousel2'].includes(cfg.animation)&&slot==='multiple';
+ const sig=JSON.stringify([list,cfg,fxRate,s.backs]);if(sig===signature)return;signature=sig;
+ // No reconstruir las cartas cuando cambian solo las opciones visuales.
+ // Mantener los nodos preserva el avance exacto del carrusel.
+ const structural=JSON.stringify([list.map(c=>[c.id,c.product_id,c.image,c.price,c.language,c.name]),isCarousel,slot]);
+ const sameStructure=structural===structureSignature && stage.children.length>0;
+ structureSignature=structural;
+ stage.className='stage '+(slot==='multiple'?'multiple':'single')+(isCarousel?' carousel-mode':'');
+ const gap=clamp(cfg.carouselGap??22,0,100,22);
+ const cardWidth=Math.max(130,Math.min(260,Math.round(window.innerWidth*.19)));
+ const perCard=Math.max(1.3,Math.min(6,clamp(cfg.duration,2,120,12)/3));
+ const sequence=list; // Cada carta aparece una vez por vuelta, de mayor a menor precio.
+ const renderCard=(c,i)=>{
+  const footer=cfg.showPrice?Math.min(110,Math.max(50,clamp(cfg.priceFont,10,100,28)*1.6+14)):12;
+  const extra=slot==='a'&&cfg.winnerName?Math.min(100,clamp(cfg.winnerFont,10,100,26)+10):0;
+  const effect=['float','spin','sway'].includes(cfg.effect)?cfg.effect:(cfg.animation==='spin'?'spin':'none');
+  const style=`--dur:${clamp(cfg.duration,2,120,12)}s;--footer-height:${footer+extra}px;`;
+  return `<div class="item ${isCarousel?'':safe(cfg.animation||'none')}" style="${style}"><div class="card3d extra-${effect}"><div class="face front"><img src="${safe(c.image)}" alt="">${cfg.holographic?'<div class="holo"></div>':''}</div><div class="face back ${c.language==='Japanese'?'japanese':'english'}"><img class="reverse-art" src="${safe(c.language==='Japanese'?'/reverso_japones_oficial.png':'/reverso_internacional_oficial.jpg')}" alt="Reverso de carta"></div></div>${priceHTML(c.price,cfg)}${slot==='a'&&cfg.winnerName?`<div class="winner" style="font-size:${clamp(cfg.winnerFont,10,100,26)}px">${safe(cfg.winnerName)}</div>`:''}</div>`;
+ };
+ if(sameStructure){
+  // Cambios de fuente, separación, holográfico, moneda, velocidad o
+  // efecto adicional: actualizar sobre los elementos existentes.
+  const nodes=Array.from(stage.querySelectorAll('.item'));
+  const effect=['float','spin','sway'].includes(cfg.effect)?cfg.effect:(cfg.animation==='spin'?'spin':'none');
+  nodes.forEach((node,i)=>{
+   const c=list[i];if(!c)return;
+   const footer=cfg.showPrice?Math.min(110,Math.max(50,clamp(cfg.priceFont,10,100,28)*1.6+14)):12;
+   const extra=slot==='a'&&cfg.winnerName?Math.min(100,clamp(cfg.winnerFont,10,100,26)+10):0;
+   node.style.setProperty('--dur',clamp(cfg.duration,2,120,12)+'s');
+   node.style.setProperty('--footer-height',(footer+extra)+'px');
+   if(!isCarousel)node.className='item '+safe(cfg.animation||'none');
+   const card=node.querySelector('.card3d');
+   if(card)card.className='card3d extra-'+effect;
+   const front=node.querySelector('.face.front');
+   if(front){const holo=front.querySelector('.holo');if(cfg.holographic&&!holo)front.insertAdjacentHTML('beforeend','<div class="holo"></div>');else if(!cfg.holographic&&holo)holo.remove();}
+   const price=node.querySelector('.price'),html=priceHTML(c.price,cfg);
+   if(price){const holder=document.createElement('div');holder.innerHTML=html;const next=holder.firstElementChild;
+    if(next){price.style.fontSize=next.style.fontSize;price.className=next.className;
+     if(price.innerHTML!==next.innerHTML)price.innerHTML=next.innerHTML;
+    }else price.remove();
+   }else if(html){const cardNode=node.querySelector('.card3d');if(cardNode)cardNode.insertAdjacentHTML('afterend',html);}
+   const winner=node.querySelector('.winner');
+   if(slot==='a'){
+    if(cfg.winnerName){if(winner){winner.textContent=cfg.winnerName;winner.style.fontSize=clamp(cfg.winnerFont,10,100,26)+'px';}
+     else node.insertAdjacentHTML('beforeend',`<div class="winner" style="font-size:${clamp(cfg.winnerFont,10,100,26)}px">${safe(cfg.winnerName)}</div>`);
+    }else if(winner)winner.remove();
+   }
+  });
+  if(isCarousel){
+   stage.style.setProperty('--carousel-gap',gap+'px');
+   stage.style.setProperty('--carousel-width',cardWidth+'px');
+   carouselSpeed=Math.max(25,Math.min(180,(cardWidth+gap)/perCard));
+  }
+  return;
+ }
+ stopCarousel();
+ if(isCarousel){
+  const track=sequence.map(renderCard).join('');
+  carouselSpeed=Math.max(25,Math.min(180,(cardWidth+gap)/perCard));
+  stage.style.setProperty('--carousel-gap',gap+'px');
+  stage.style.setProperty('--carousel-width',cardWidth+'px');
+  stage.innerHTML=`<div class="moving-track">${track}</div>`;
+  carouselRaf=requestAnimationFrame(animateCarousel);
+ }else{stage.innerHTML=list.map(renderCard).join('');}
+
+ }catch(e){console.error('Overlay:',e)}}
+setInterval(update,1000);update();
+</script></html>

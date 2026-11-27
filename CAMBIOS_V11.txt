@@ -1,0 +1,1 @@
+V11: Reverso internacional obtenido de la captura proporcionada por el usuario (recortado y rectificado). Reverso japonés enlazado a Bulbagarden Archives y requiere internet. Precio con ancho automático, sin recorte, animación USD→MXN. MXN es una conversión usando /api/fx; NO es cotización directa de Collectr. El valor puede diferir del que muestra Collectr en MXN.

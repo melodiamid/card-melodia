@@ -1,0 +1,1 @@
+V23: Si ADVFN no incluye Cierre en HTML, abre Chromium visible y espera el widget renderizado. No utiliza Ultimo ni Apertura. /api/fx?refresh=1 devuelve error detallado y fuente.

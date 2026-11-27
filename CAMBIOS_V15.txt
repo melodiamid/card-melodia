@@ -1,0 +1,1 @@
+V15: Fuente automática USD/MXN ADVFN. Actualización cada 30 minutos, botón de actualización inmediata, respaldo de última tasa válida con aviso y opción manual conservada. No modifica Collectr ni animaciones.

@@ -1,0 +1,10 @@
+CORRECCION V27 - DINAMICA DE 8 ENERGIAS
+
+1. Cierra TODAS las ventanas de consola de CARD STUDIO anteriores.
+2. Extrae el ZIP en una carpeta NUEVA (no ejecutes archivos dentro del ZIP).
+3. Haz doble clic en INICIAR_DINAMICA.bat y espera a que termine la comprobacion de dependencias.
+4. El panel se abre automaticamente: http://127.0.0.1:8765/dinamica
+5. Overlay para TikTok LIVE Studio: http://127.0.0.1:8765/dinamica-overlay
+6. En el celular reemplaza 127.0.0.1 por la IP local de la PC.
+
+Si el servidor dice 'puerto 8765 ocupado', cierra la version anterior. No abras una URL antes de iniciar el servidor.

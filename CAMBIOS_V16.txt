@@ -1,0 +1,1 @@
+V16: Reversos fijos integrados desde las dos imágenes facilitadas por el usuario. Inglés/internacional y japonés. Se fusionan visualmente 30th Celebration y Classic Collection; al abrir se consultan ambos IDs y se combinan las cartas sin alterar Collectr.

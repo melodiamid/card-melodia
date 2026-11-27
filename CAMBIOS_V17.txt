@@ -1,0 +1,1 @@
+V17: Google Finance USD/MXN principal; ADVFN respaldo; cache persistente. Overlay sin mensajes de error sobre las cartas; etiquetas USD/MXN alternadas sin superposición. Se conservaron animaciones y reversos de V16.

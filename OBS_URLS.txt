@@ -1,0 +1,4 @@
+PANEL: http://127.0.0.1:8765/dinamica.html
+OVERLAY OBS: http://127.0.0.1:8765/dinamica-overlay.html
+
+Inicia INICIAR_DINAMICA.bat y deja abierta la ventana negra. En OBS agrega una fuente Navegador y pega la URL de overlay. Si usas otro equipo, reemplaza 127.0.0.1 con la IP local de la PC.

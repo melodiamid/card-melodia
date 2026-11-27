@@ -1,0 +1,1 @@
+V21: Tipo de cambio automático lee exclusivamente el valor Cierre ant. de Google Finance. No usa el precio actual ni ADVFN. Guarda última tasa válida de cierre anterior. Si no puede leerlo, muestra aviso y permite tasa manual. No modifica animaciones.\n

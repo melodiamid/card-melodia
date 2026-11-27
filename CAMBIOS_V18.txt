@@ -1,0 +1,1 @@
+V18: Carrusel por movimiento continuo de nodos reales, sin duplicar cartas en pantalla. Cada carta avanza de derecha a izquierda; al salir por la izquierda se reubica al final de la fila. Respeta orden descendente por precio y separacion configurada.

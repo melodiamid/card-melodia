@@ -1,0 +1,1 @@
+V20: Los ajustes visuales del overlay (fuentes, efectos, holográfico, tipo de cambio, separación y velocidad) se aplican sin reconstruir el carrusel ni reiniciar su posición. El carrusel solo se reinicia al cambiar la selección de cartas o el modo de presentación.
